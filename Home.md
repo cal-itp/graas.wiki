@@ -1,1 +1,1 @@
-Welcome to the graas wiki!
+Welcome to the GRaaS wiki!
