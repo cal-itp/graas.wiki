@@ -16,7 +16,7 @@
 
 ## What is GRaaS?
 
-GRaaS is a web app that creates GTFS-RT feeds using a variety of Android, iOS, and other internet-capable devices. This allows transit agencies to create to transmit their real-time vehicle positions and integrate them with different third-party applications that can provide journey planning capabilities. 
+GRaaS is a web app that creates GTFS-RT feeds using a variety of Android, iOS, and other internet-capable devices. This allows transit agencies to transmit their real-time vehicle positions and integrate them with different third-party applications that provide journey planning capabilities. 
 
 ### History of GRaaS
 
