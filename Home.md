@@ -59,6 +59,8 @@ The team has tested the following tablets and phones in the field and are confid
 
 ### GTFS-RT Readiness
 
+Coming soon!
+
 ## Field Operations
 The nature of the project requires that the team works closely with transit agencies to test GRaaS and to maximize its utility for agencies and riders. The process varies from one agency to another, but there are some general requirements that apply to everyone. Initially, agencies need to meet the prerequisites for running GRaaS. Once that is out of the way, the team can start setting up an agency's devices with their unique routes and provide training on the best practices of using GRaaS and maintaining good results. Outside of that, the team provides daily reports that provide agencies with technical insights on how the demonstration is running and work with them towards full deployment of the software on their fleet. 
 
