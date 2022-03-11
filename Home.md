@@ -6,15 +6,18 @@
 
 2. [History of GRaaS](#history-of-graas)
 
-3. [Field Operations](#field-operations)
+3. [GRaaS Prerequisites](#graas-prerequisites)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. [GRaaS Prerequisites](#graas-prerequisites)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. [Recommended Hardware](#recommended-hardware)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i. [Recommended Hardware](#recommended-hardware)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. [GTFS-RT Readiness](#gtfsrt-readiness)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. [Ongoing Support](#ongoing-support)
+4. [Field Operations](#field-operations)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c. [Troubleshooting](#troubleshooting)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. [Ongoing Support](#ongoing-support)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. [Troubleshooting](#troubleshooting)
+
 
 ## What is GRaaS?
 
@@ -35,24 +38,27 @@ GRaaS adds to the growing number of Mobility ‘as a Service’ projects in the 
 
 As the industry standard, GTFS-RT feeds can be read by most journey planning apps like Google Maps, Apple Maps, TransitApp, etc. Before GRaaS, transit agencies could either pay specialized companies or simply not provide real-time information. We created GRaaS to change that.
 
-## Field Operations
-The nature of the project requires that the team works closely with transit agencies to test GRaaS and to maximize its utility for agencies and riders. The process varies from one agency to another, but there are some general requirements that apply to everyone. Initially, agencies need to meet the prerequisites for running GRaaS. Once that is out of the way, the team can start setting up an agency's devices with their unique routes and provide training on the best practices of using GRaaS and maintaining good results. Outside of that, the team provides daily reports that provide agencies with technical insights on how the demonstration is running and work with them towards full deployment of the software on their fleet. 
+## GRaaS Prerequisites 
+Running GRaaS requires a dedicated internet-capable smartphone or tablet on each transit vehicle, and a good internet connection needs to be available to ensure higher quality data points. 
 
-### GRaaS Prerequisites 
-Running GRaaS requires a dedicated internet-capable smartphone or tablet on each transit vehicle, a good internet connection needs to be available to ensure higher quality data points. 
+### Recommended Hardware:
 
-Recommended Hardware:
-
-The team has also developed a hardware version of GRaaS that is completely dedicated to transmitting GTFS data. This was developed as a solution to various issues that we found during our demonstrations using different tablets and smartphones such as screen timeouts, OS updates, and more.
+The team has also developed a hardware version of GRaaS (dubbed Babyshark) that is completely dedicated to transmitting GTFS data. This was developed as a solution to various issues that we found during our demonstrations using different tablets and smartphones such as screen timeouts, OS updates, and more.
 
 You can still use GRaaS on other hardware such as tablets and smartphones. However, the following operational guidelines should be followed:
 
-- Use an internet enabled device, not a WiFi only device
+- Use an internet-enabled device, not a WiFi-only device
 - Ensure that the device is connected to data, either via a SIM card or WIFI connection
 - Do not lock the device as it disrupts location data
 - Check that all software is up-to-date before running the app to eliminate any pop-ups which disrupt location services
 
 The team has tested the following tablets and phones in the field and are confident in their ability to run the software:
 
-1. iPad
-1. Samsung Galaxy Tab
+- iPad
+- Samsung Galaxy Tab
+
+### GTFS-RT Readiness
+
+## Field Operations
+The nature of the project requires that the team works closely with transit agencies to test GRaaS and to maximize its utility for agencies and riders. The process varies from one agency to another, but there are some general requirements that apply to everyone. Initially, agencies need to meet the prerequisites for running GRaaS. Once that is out of the way, the team can start setting up an agency's devices with their unique routes and provide training on the best practices of using GRaaS and maintaining good results. Outside of that, the team provides daily reports that provide agencies with technical insights on how the demonstration is running and work with them towards full deployment of the software on their fleet. 
+
