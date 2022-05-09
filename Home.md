@@ -56,6 +56,7 @@ The team has tested the following tablets and phones in the field and are confid
 
 - iPad
 - Samsung Galaxy Tab
+- iPhone
 
 ### GTFS-RT Readiness
 
