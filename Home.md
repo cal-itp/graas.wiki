@@ -60,6 +60,8 @@ The team has tested the following tablets and phones in the field and are confid
 
 ### GTFS-RT Readiness
 
+The following table contains a list of items that are needed to facilitate the running of the GRaaS app. In some cases, the items are required to produce GTFS-RT. 
+
 | Item | GTFS-RT Use Case Requirements | Associate check(s) in assessment process | Description |
 | ----- | ---- | ---- | ---- |
 | A GTFS Schedule feed is published | Required for GRaaS UI and prediction engine | #1: GTFS Schedule Published | A static GTFS feed must be created and hosted at a downloadable URL by the transit agency. This check is required to pass before all other checks can be completed. |
