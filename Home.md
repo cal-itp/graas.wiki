@@ -85,11 +85,11 @@ Once an agency has met the minimum requirements for running GRaaS, the team prod
 4. Make sure location access is granted to the browser. 
 5. Have Google Chrome installed on all Android devices in case it isn’t on some. Safari works well for iPads. 
 6. Set Google Chrome as the default web browser on the tablet by going to Settings / Apps / Choose default apps / Browser app. 
-7. Clear history/cache
-Make sure that the person in charge of operations is in the room, or whoever will be directly engaging with drivers to walk them through the process of launching GRaaS. 
-Would help to have the onboarding instructions readily available either through print or just on your computer. We can of course share our screen as well.
-Emphasize importance of having browser on in foreground
-Emphasize importance of daily power cycle. 
+7. Clear history/cache.
+8. Make sure that the person in charge of operations is attending the meetin. This is going to the point of contact who engages the drivers to walk them through the process of launching GRaaS. 
+8.1. It would help to have the onboarding instructions readily available either through print or just on your computer. We can of course share our screen as well.
+9. Emphasize the importance of having the browser running the foreground. Since GRaaS is a webapp that uses location information, it cannot be minimized into the background. If that happens, location information will stop being transmitted and GRaaS will be paused. 
+10. From the team's experience, a regularly scheduled power cycle (eg: every day or every week) is an important factor in consistently receiving higher quality updates. After keeping devices running for a few days, we have noticed that the update frequency goes down. 
 
 
 ## Troubleshooting
