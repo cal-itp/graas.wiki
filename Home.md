@@ -93,8 +93,8 @@ Once an agency has met the minimum requirements for running GRaaS, the team prod
 10. From the team's experience, a regularly scheduled power cycle (eg: every day or every week) is an important factor in consistently receiving higher quality updates. After keeping devices running for a few days, we have noticed that the update frequency goes down. 
 
 
-## Troubleshooting
-Outside of software considerations, GRaaS also relies on internet-capable devices to run the webapp. This section was created based on the experience the team has had so far in working with agencies in California. 
+### Troubleshooting
+Other than software issues, GRaaS also relies on tablets and phones to run the webapp. This section was created to document the troubleshooting the team has had to do while working with California transit agencies. 
 
-## Troubleshooting Tablets:
+### Troubleshooting Tablets:
 **If a tablet is not giving lat/long updates:** 
