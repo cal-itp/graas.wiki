@@ -109,7 +109,7 @@ Sometimes the camera does not work well and cannot catch the QR code during the 
 1. Make sure Google Chrome is set as the default browser on Android tablets and Safari on iPads. You can do this through the tablet/phone settings. Both Google Chrome and Safari have been tested through demonstrations and the team can't speak for the effectiveness of other browsers in running GRaaS. 
 2. Try to connect to wifi and repeat. If this works, then the 4G/LTE connection might not be working, or is not good in that specific location.
 
-If the above options don't work, try the following:  
+**If the above options don't work, try the following:**  
 1. Power cycle the tablet. 
 2. Try again, if still not working, clear cache / history and re-do the process. 
 3. Try to use it in a different location with a working internet connection, ideally where there is a clear view of the sky. Sometimes the device GPS can be the problem. 
