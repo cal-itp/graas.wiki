@@ -87,8 +87,7 @@ Once an agency has met the minimum requirements for running GRaaS, the team prod
 6. Set Google Chrome as the default web browser on the tablet by going to Settings / Apps / Choose default apps / Browser app. 
 7. Clear history/cache.
 8. Make sure that the person in charge of operations is attending the meetin. This is going to the point of contact who engages the drivers to walk them through the process of launching GRaaS. 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. It would help to have the onboarding instructions readily available through print or on a good quality computer screen. The team has shared their screen before during this process, but printing the instructions has always been the most effective because of the QR code that needs to be scanned to sync an agency to their schedule. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. It would help to have the onboarding instructions readily available through print or on a good quality computer screen. The team has shared their screen before during this process, but printing the instructions has always been the most effective because of the QR code that needs to be scanned to sync an agency to their schedule. 
 9. Emphasize the importance of having the browser running in the foreground with the screen on at all times. Since GRaaS is a webapp that uses location information, it cannot function while minimized. If that happens, location information will stop being transmitted and GRaaS will be paused. 
 10. From the team's experience, a regularly scheduled power cycle (eg: every day or every week) is an important factor in consistently receiving higher quality updates. After keeping devices running for a few days, we have noticed that the update frequency goes down. 
 
