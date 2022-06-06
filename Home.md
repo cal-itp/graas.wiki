@@ -18,6 +18,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. [Troubleshooting](#troubleshooting)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [Troubleshooting Tablets](#troubleshooting-tablets)
 
 ## What is GRaaS?
 
@@ -93,3 +94,7 @@ Once an agency has met the minimum requirements for running GRaaS, the team prod
 
 
 ## Troubleshooting
+Outside of software considerations, GRaaS also relies on internet-capable devices to run the webapp. This section was created based on the experience the team has had so far in working with agencies in California. 
+
+## Troubleshooting Tablets:
+**If a tablet is not giving lat/long updates:** 
