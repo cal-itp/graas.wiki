@@ -78,7 +78,7 @@ The following table contains a list of items that are needed to facilitate the r
 ## Field Operations
 Once an agency has met the minimum requirements for running GRaaS, the team produces a unique QR code that can be read by a tablet or phone which sets up the GRaaS webapp with the agency's vehicles and routes. When onboarding a new agency, it is recommended that they are onboarded thoroughly to make sure that their drivers are running the app according to best practices. Each agency has a dashboard that is updated with daily trip reports which contain metadata on the trips made that day. This data includes the average lat/long update frequency, the vehicle number, trip ID, and other useful information. 
 
-**General recommendations in the case an agency already has the required hardware include: **
+**General recommendations in the case an agency already has the required hardware include:**
 1. Confirm make/mode of devices. 
 2. Make sure that device passcodes are on-hand prior to meeting with them.  
 3. Make sure the tablet(s) are connected to a stable internet connection. If the 4G/LTE isn’t working well, try and get them connected to Wifi prior to meeting with them. 
