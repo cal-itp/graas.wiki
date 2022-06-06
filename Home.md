@@ -18,7 +18,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. [Troubleshooting](#troubleshooting)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [Troubleshooting Tablets](#troubleshooting-tablets)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a.i. [Troubleshooting Tablets](#troubleshooting-tablets)
 
 ## What is GRaaS?
 
@@ -113,5 +113,3 @@ Sometimes the camera does not work well and cannot catch the QR code during the 
 1. Power cycle the tablet. 
 2. Try again, if still not working, clear cache / history and re-do the process. 
 3. Try to use it in a different location with a working internet connection, ideally where there is a clear view of the sky. Sometimes the device GPS can be the problem. 
-
-
