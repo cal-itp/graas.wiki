@@ -96,7 +96,7 @@ Once an agency has met the minimum requirements for running GRaaS, the team prod
 ### Troubleshooting
 Other than software issues, GRaaS also relies on tablets and phones to run the webapp. This section was created to document the troubleshooting the team has had to do while working with California transit agencies. 
 
-### Troubleshooting Tablets:
+### Troubleshooting Tablets
 **Common issues with older tablets:**  
 Sometimes the camera does not work well and cannot catch the QR code during the onboarding process. There are a few things that you can try to get it to work, but some older models just won't pick up QR codes well. 
 1. Make sure lighting is good. 
@@ -113,4 +113,5 @@ If the above options don't work, try the following:
 1. Power cycle the tablet. 
 2. Try again, if still not working, clear cache / history and re-do the process. 
 3. Try to use it in a different location with a working internet connection, ideally where there is a clear view of the sky. Sometimes the device GPS can be the problem. 
+
 
