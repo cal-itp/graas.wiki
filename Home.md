@@ -125,9 +125,9 @@ Sometimes the camera does not work well and cannot catch the QR code during the 
 1. Connect ipad to mac with USB/lightning cable
 1. On the Configurator main screen, select the `All Devices` tab
 1. A large ipad icon should appear, with a copy of the ipad's home screen. If icon doesn't appear, disconnect device, wait a few seconds and reconnect. If icon still doesn't appear, [reset ipad](https://support.apple.com/en-us/HT210631)
-1. Right-click on icon, from the context menu, choose Advanced->Stop Single App Mode
+1. Right-click on icon, from the context menu choose Advanced->Stop Single App Mode
 1. Wait a few seconds for the mode change to take effect on the ipad
-1. Press Home button on ipad to get to main screen
+1. Press `Home` button on ipad to get to main screen
 1. Done
 
 
