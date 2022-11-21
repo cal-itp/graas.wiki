@@ -113,3 +113,21 @@ Sometimes the camera does not work well and cannot catch the QR code during the 
 1. Power cycle the tablet. 
 2. Try again, if still not working, clear cache / history and re-do the process. 
 3. Try to use it in a different location with a working internet connection, ideally where there is a clear view of the sky. Sometimes the device GPS can be the problem. 
+
+### Single app mode for ipads
+**Putting ipads into single app mode**
+1. _[Write me]_
+
+**Taking ipads out of single app mode**
+1. Install [Apple Configurator app](https://apps.apple.com/app/id1037126344) on a mac 
+1. Create credentials using `credentials for ipad single app mode` secure note in bitwarden, you will end up with a file called CalITP.organization
+1. Double-click file, enter password from secure note
+1. Connect ipad to mac with USB/lightning cable
+1. On the Configurator main screen, select the `All Devices` tab
+1. A large ipad icon should appear, with a copy of the ipad's home screen. If icon doesn't appear, disconnect device, wait a few seconds and reconnect. If icon still doesn't appear, [reset ipad](https://support.apple.com/en-us/HT210631)
+1. Right-click on icon, from the context menu, choose Advanced->Stop Single App Mode
+1. Wait a few seconds for the mode change to take effect on the ipad
+1. Press Home button on ipad to get to main screen
+1. Done
+
+
